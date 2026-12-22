@@ -38,6 +38,9 @@ def index():
 def home():
     return render_template("index.html")
 
+@app.route("/card")
+def card():
+    return render_template("card.html")
 
 @app.route("/courses")
 def courses():
@@ -138,6 +141,14 @@ def courses():
         course_alts=course_alts,
     )
 
+@app.route("/login")
+def login():
+    return render_template("login.html")
+
+
+@app.route("/register")
+def register():
+    return render_template("register.html")
 
 
 if __name__ == '__main__':

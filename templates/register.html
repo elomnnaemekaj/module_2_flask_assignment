@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block dedicated_css %}
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/login_register.css') }}">
+{% endblock %}
+{% block title %}REGISTER | JUNE TECH{% endblock %}
+{% block content %}
+    <section class="register-section">
+        <aside class="register-aside">
+            <h1>Join JUNE TECH SCHOOL</h1>
+            <p>Start your journey towards a brighter future today.</p>
+        </aside>
+        <aside class="register-form-wrapper">
+            <article class="register-article">
+                <h2>Create Account</h2>
+                <form action="{{ url_for('register') }}"
+                      method="post"
+                      class="register-form">
+                    <span class="register-label-input-wrapper">
+                        <label for="first_name"  class="register-fname-label">
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                        </label>
+                        <input type="text"
+                               name="first_name"
+                               id="first_name"
+                               placeholder="First Name"
+                               class="register-fname-field">
+                    </span>
+                    <span class="register-label-input-wrapper">
+                        <label for="last_name" class="register-lname-label">
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg>
+                        </label>
+                        <input type="text"
+                               name="last_name"
+                               id="last_name"
+                               placeholder="Last Name"
+                               class="register-lname-field">
+                    </span>
+                    <span class="register-label-input-wrapper">
+                        <label for="user_email"  class="register-email-label">
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </label>
+                        <input type="email"
+                               name="user_email"
+                               id="user_email"
+                               placeholder="Email"
+                               class="register-email-field">
+                    </span>
+                    <span class="register-label-input-wrapper">
+                        <label for="password"  class="register-password-label">
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+                                <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>
+                        </label>
+                        <input type="password"
+                               name="password"
+                               id="password"
+                               placeholder="************"
+                               class="register-password-field">
+                    </span>
+                    <div class="agreement-div">
+                        <div>
+                            <input type="checkbox" name="agreement" id="agreement">
+                            <label for="agreement">I agree to the <a href="#">Terms and Conditions</a></label>
+                        </div>
+                    </div>
+                    <button type="submit" class="register-btn">Register</button>
+                </form>
+                <h3>Already have an account? <a href="{{ url_for('login') }}">Login</a></h3>
+            </article>
+        </aside>
+    </section>
+{% endblock %}
