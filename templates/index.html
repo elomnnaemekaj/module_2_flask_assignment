@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block dedicated_css %}
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/index.css') }}">
+{% endblock %}
+{% block title %}HOME | JUNE TECH{% endblock %}
+{% block content %}
+    <section class="landing-section">
+        <article class="landing-article">
+            <h3 class="welcome">Welcome to</h3>
+            <h1 class="june-tech-school">JUNE TECH SCHOOL</h1>
+            <h4 class="learn-build-excel">Learn. Build. Excel.</h4>
+            <p class="hero-paragraph">
+                Get world-class training in Software Engineering, Web Development and more. Your future in tech starts here.
+            </p>
+        </article>
+        <aside class="landing-aside">
+            <a class="explore-courses-btn" href="{{ url_for('courses') }}">Explore Courses</a>
+            <a class="about-us-btn" href="{{ url_for('about') }}">About Us</a>
+        </aside>
+    </section>
+{% endblock %}

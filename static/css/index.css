@@ -1,0 +1,208 @@
+.landing-section {
+  margin: 0;
+  min-height: 100vh;
+  background-color: rgb(1, 13, 173) 0%;
+  background-image:
+    linear-gradient(
+      to right,
+      rgb(1, 13, 173) 0%,
+      rgba(26, 15, 129, 0.9) 35%,
+      rgba(15, 32, 129, 0.3) 65%,
+      rgba(15, 45, 129, 0) 100%
+    ),
+    url("../images/hero.jpg");
+
+  background-size:
+    100% 100%,
+    auto 100%;
+  background-position:
+    left top,
+    right center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  padding: 100px 50px;
+}
+
+.landing-article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.welcome {
+  color: white;
+  font-size: 70px;
+  font-weight: bold;
+}
+
+.june-tech-school {
+  color: rgb(255, 196, 0);
+  font-size: 100px;
+  font-weight: bold;
+}
+
+.learn-build-excel {
+  color: white;
+  font-size: 50px;
+  margin-top: 10px;
+}
+
+.hero-paragraph {
+  color: white;
+  font-size: 30px;
+  margin-top: 20px;
+  font-weight: 900;
+  width: 50%;
+}
+
+.landing-aside {
+  display: flex;
+  gap: 10px;
+  margin-top: 50px;
+}
+
+.explore-courses-btn {
+  width: 200px;
+  height: 50px;
+  background: rgb(255, 196, 0);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 900;
+  color: black;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-us-btn {
+  width: 150px;
+  height: 50px;
+  background: none;
+  border: 1px solid lightblue;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 900;
+  color: white;
+  border-radius: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+@media screen and (max-width: 1366px) {
+  .welcome {
+    font-size: 50px;
+  }
+
+.june-tech-school {
+    font-size: 70px;
+  }
+
+.learn-build-excel {
+    font-size: 30px;
+  }
+
+.hero-paragraph {
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 1040px) {
+  .landing-section {
+    background-image:
+      linear-gradient(
+        to bottom,
+        rgb(1, 13, 173) 0%,
+        rgba(26, 15, 129, 0.9) 35%,
+        rgba(15, 32, 129, 0.3) 65%,
+        rgba(15, 45, 129, 0) 100%
+      ),
+      url("../images/hero.jpg");
+    background-size:
+      100% 100%,
+      cover;
+    background-position:
+      top center,
+      center bottom;
+    padding: 20px;
+  }
+
+.landing-article {
+    text-align: center;
+  }
+
+.hero-paragraph {
+    width: unset;
+  }
+
+.landing-aside {
+    justify-content: center;
+  }
+}
+
+
+@media screen and (max-width: 650px) {
+  .welcome {
+    font-size: 30px;
+  }
+
+.june-tech-school {
+    font-size: 40px;
+  }
+
+.learn-build-excel {
+    font-size: 20px;
+  }
+
+.hero-paragraph {
+    font-size: 16px;
+  }
+
+.explore-courses-btn {
+    width: 150px;
+    font-weight: 600;
+  }
+
+.about-us-btn {
+    width: 100px;
+    font-weight: 600;
+  }
+}
+
+
+@media screen and (max-width: 500px) {
+  .welcome {
+    font-size: 20px;
+  }
+
+.june-tech-school {
+    font-size: 30px;
+  }
+
+.learn-build-excel {
+    font-size: 16px;
+  }
+
+.hero-paragraph {
+    font-size: 14px;
+  }
+}
+
+
+@media screen and (max-width: 360px) {
+  .june-tech-school {
+    font-size: 25px;
+  }
+
+.learn-build-excel {
+    font-size: 14px;
+  }
+
+.hero-paragraph {
+    font-size: 12px;
+  }
+}
