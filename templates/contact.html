@@ -1,0 +1,138 @@
+{% extends "base.html" %}
+{% block dedicated_css %}
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/contact.css') }}">
+{% endblock %}
+{% block title %}CONTACT | JUNE TECH{% endblock %}
+{% block content %}
+    <section class="contact-top-section">
+        <h1>Contact Us</h1>
+        <p>We are here to help you</p>
+    </section>
+    <section class="contact-bottom-section">
+        <article class="contact-article">
+            <h2 class="contact-article-h2">Get in Touch</h2>
+            <p class="contact-article-p">Have questions? Reach out to us. We'd love to hear from you.</p>
+            <table class="contact-article-table">
+                <tbody>
+                    <tr class="contact-article-tr">
+                        <th>
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="#2563eb"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+                                <rect width="20" height="16" x="2" y="4" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </th>
+                        <th>Email:</th>
+                        <td>info@junetechschool.com</td>
+                    </tr>
+                    <tr class="contact-article-tr">
+                        <th>
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="#2563eb"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </th>
+                        <th>Phone:</th>
+                        <td>+353 85 123 4567</td>
+                    </tr>
+                    <tr class="contact-article-tr">
+                        <th>
+                            <svg xmlns="http://w3.org"
+                                 width="24"
+                                 height="24"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="#2563eb"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </th>
+                        <th>Location:</th>
+                        <td>JUNE TECH SCHOOL, 42 Fitzwilliam Lane, Dublin 2, D02 X999, Ireland.</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div id="contact-details">
+                <b>Email:</b>
+                <p>info@junetechschool.com</p>
+                <b>Phone:</b>
+                <p>+353 85 123 4567</p>
+                <b>Location:</b>
+                <p>JUNE TECH SCHOOL, 42 Fitzwilliam Lane, Dublin 2, D02 X999, Ireland.</p>
+            </div>
+        </article>
+        <aside class="contact-aside">
+            <form action="{{ url_for('contact') }}" method="post" class="contact-form">
+                <h2>Send a Message</h2>
+                <span class="contact-label-input-wrapper">
+                    <label for="your_name"  class="contact-your-name-label">
+                        <svg xmlns="http://w3.org"
+                             width="24"
+                             height="24"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                            <circle cx="12" cy="7" r="4" />
+                        </svg>
+                    </label>
+                    <input type="text"
+                           name="your_name"
+                           id="your_name"
+                           placeholder="Your Name"
+                           class="contact-your-name-field">
+                </span>
+                <span class="contact-label-input-wrapper">
+                    <label for="your_email" class="contact-email-label">
+                        <svg xmlns="http://w3.org"
+                             width="24"
+                             height="24"
+                             viewBox="0 0 24 24"
+                             fill="none"
+                             stroke="currentColor"
+                             stroke-width="2"
+                             stroke-linecap="round"
+                             stroke-linejoin="round">
+                            <rect width="20" height="16" x="2" y="4" rx="2" />
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                        </svg>
+                    </label>
+                    <input type="email"
+                           name="your_email"
+                           id="your_email"
+                           placeholder="Your Email"
+                           class="contact-email-field">
+                </span>
+                <textarea name="your_message"
+                          id="your_message"
+                          placeholder="Your message"
+                          class="message-field"></textarea>
+                <button type="submit" class="send-message-btn">Send Message</button>
+            </form>
+        </aside>
+    </section>
+{% endblock %}

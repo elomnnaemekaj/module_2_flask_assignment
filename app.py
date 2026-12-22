@@ -44,6 +44,10 @@ def about():
     return render_template("about.html", lists=lists)
 
 
+@app.route("/contact")
+def contact():
+    return render_template("contact.html")
+
 
 @app.route("/card")
 def card():
