@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block dedicated_css %}
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/about.css') }}">
+{% endblock %}
+{% block title %}ABOUT | JUNE TECH{% endblock %}
+{% block content %}
+    <section class="about-top-section">
+        <h1>About Us</h1>
+    </section>
+    <section class="about-bottom-section">
+        <article class="about-article">
+            <h2 class="our-mission">Our Mission</h2>
+            <p class="our-mission-paragraph">
+                At JUNE TECH SCHOOL, our mission is to provide high quality, practical and affordable tech education that empowers
+                individuals and builds a skilled workforce for a digital future
+            </p>
+            <ul class="about-ul">
+                {% for list in lists %}
+                    <li class="about-li">{{ list }}</li>
+                {% endfor %}
+            </ul>
+        </article>
+        <aside class="about-aside">
+            <img src="{{ url_for('static', filename='/images/about-hero.jpg') }}"
+                 alt="four students studying with a laptop"
+                 class="about-hero-img">
+        </aside>
+    </section>
+{% endblock %}

@@ -38,6 +38,13 @@ def index():
 def home():
     return render_template("index.html")
 
+@app.route("/about")
+def about():
+    lists = ["Expert Instructors", "Hands-on Learning", "Flexible Learning Options"]
+    return render_template("about.html", lists=lists)
+
+
+
 @app.route("/card")
 def card():
     return render_template("card.html")
