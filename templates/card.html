@@ -1,0 +1,17 @@
+{% macro card(img_path, alt_txt, course_title, course_paragraph, btn_text="Learn More") %}
+    <section class="card-container">
+        <span class="img-container">
+            {% if img_path %}
+                <img src="{{ url_for('static', filename=img_path) }}"
+                     alt="{{ alt_txt }}"
+                     class="card-img">
+            {% endif %}
+        </span>
+        <article class="card-article">
+            <h2>{{ course_title }}</h2>
+            <p>{{ course_paragraph }}</p>
+            {{ caller() if caller is defined else "" }}
+        </article>
+        <button type="button" class="card-btn">{{ btn_text }}</button>
+    </section>
+{% endmacro %}

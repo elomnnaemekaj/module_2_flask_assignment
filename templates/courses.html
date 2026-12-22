@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% from "card.html" import card %}
+{% block dedicated_css %}
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/courses.css') }}">
+{% endblock %}
+{% block title %}COURSES | JUNE TECH{% endblock %}
+{% block content %}
+    <section class="courses-banner">
+        <article class="courses-banner-article">
+            <h1>Our Courses</h1>
+            <p>Learn in-demand skills</p>
+        </article>
+    </section>
+    <section class="courses-section">
+        <article class="card-list">
+            {% for i in range(course_titles|length) %}
+                {{ card(
+                    img_path="images/" ~ course_img[i],
+                    alt_txt=course_alts[i],
+                    course_title=course_titles[i],
+                    course_paragraph=course_paragraphs[i]
+                ) }}
+            {% endfor %}
+        </article>
+    </section>
+{% endblock %}

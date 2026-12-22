@@ -1,0 +1,153 @@
+.courses-banner {
+  height: 30vh;
+  background-color: rgb(1, 13, 173);
+  background-image:
+    linear-gradient(
+      to right,
+      rgb(1, 13, 173) 0%,
+      rgba(26, 15, 129, 0.9) 35%,
+      rgba(15, 32, 129, 0.3) 65%,
+      rgba(15, 45, 129, 0) 100%
+    ),
+    url("../images/courses-hero.webp");
+
+  background-size:
+    100% 100%,
+    cover;
+  background-position:
+    left top,
+    right center;
+  background-repeat: no-repeat;
+  padding-left: 100px;
+}
+
+.courses-banner-article {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  gap: 10px;
+  justify-content: center;
+}
+
+.courses-banner-article > h1 {
+  font-size: 70px;
+}
+
+.courses-banner-article > p {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.courses-section {
+  min-height: fit-content;
+  padding: 50px 100px;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.card-container {
+  width: 350px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 25px;
+  border: 2px solid black;
+}
+
+.img-container {
+  background-color: rgb(6, 6, 100);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  border-radius: 20px 20px 0 0;
+}
+
+.card-list img {
+  width: 100px;
+  height: 100px;
+}
+
+.card-article {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 10px;
+  gap: 10px;
+  height: 150px;
+}
+
+.card-article > p {
+  font-weight: 500;
+}
+
+.card-btn {
+  width: 150px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(6, 6, 100);
+  color: white;
+  font-weight: 700;
+  align-self: center;
+  margin-top: 30px;
+}
+
+.card-btn:hover {
+  cursor: pointer;
+  background-color: rgb(35, 35, 196);
+}
+
+
+@media screen and (max-width: 900px) {
+  .courses-banner {
+    height: 20vh;
+    padding-left: 10%;
+  }
+
+.courses-banner-article {
+    align-items: start;
+    width: unset;
+  }
+
+.courses-banner-article > h1 {
+    font-size: 40px;
+  }
+
+.courses-banner-article > p {
+    font-size: 16px;
+  }
+
+.card-container {
+    height: 450px;
+  }
+
+.card-article {
+    height: 200px;
+  }
+}
+
+
+@media screen and (max-width: 300px) {
+  .courses-banner {
+    height: 10vh;
+  }
+
+.courses-section {
+    padding: 50px 10px;
+  }
+
+.courses-banner-article > h1 {
+    font-size: 30px;
+  }
+
+.courses-banner-article > p {
+    font-size: 12px;
+  }
+}
