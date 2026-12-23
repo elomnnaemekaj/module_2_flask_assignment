@@ -39,6 +39,10 @@ header {
   height: 100%;
 }
 
+.logo{
+  width: 300px;
+}
+
 .nav-ul {
   display: flex;
   gap: 30px;

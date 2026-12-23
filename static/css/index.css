@@ -10,7 +10,7 @@
       rgba(15, 32, 129, 0.3) 65%,
       rgba(15, 45, 129, 0) 100%
     ),
-    url("../images/hero.jpg");
+    url("../images/photography/hero-student-collaboration.png");
 
   background-size:
     100% 100%,
@@ -121,7 +121,7 @@
         rgba(15, 32, 129, 0.3) 65%,
         rgba(15, 45, 129, 0) 100%
       ),
-      url("../images/hero.jpg");
+      url("../images/photography/hero-student-collaboration.png");
     background-size:
       100% 100%,
       cover;

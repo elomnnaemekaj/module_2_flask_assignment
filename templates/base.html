@@ -6,6 +6,7 @@
         <link rel="stylesheet"
               href="{{ url_for('static', filename='css/style.css') }}">
         {% block dedicated_css %}{% endblock %}
+        <link rel="shortcut icon" href="{{ url_for('static', filename='images/branding/favicon.svg')}}" type="image/x-icon">
         <title>{% block title %} JUNE TECH {% endblock %}</title>
     </head>
     <body>
@@ -13,7 +14,9 @@
             <header>
                 <nav class="nav">
                     <a href="{{ url_for('home') }}" class="header-logo">
-                        <h1 class="logo">LOGO</h1>
+                        <div class="logo">
+                            <img src="{{ url_for('static', filename='images/branding/logo-june-tech-school.svg') }}" alt="logo">
+                        </div>
                     </a>
                     <ul class="nav-ul">
                         {% for nav_url, nav_link in nav_links.items() %}
