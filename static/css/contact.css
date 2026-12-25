@@ -221,6 +221,30 @@
 .contact-article-p {
     font-size: var(--mid-screen-xsm-fs);
   }
+
+  .contact-form > h2, .contact-article-h2 {
+    font-size: 20px;
+  }
+
+  .contact-article-p{
+    font-size: 16px;
+  }
+
+  .contact-article-table th, .contact-article-table td{
+    font-size: 14px;
+  }
+
+  .contact-your-name-field, .contact-email-field, .message-field {
+    font-size: 12px;
+  }
+
+  .contact-email-label, .contact-your-name-label {
+    display: none;
+  }
+
+  .send-message-btn{
+    font-size: 16px;
+  }
 }
 
 
