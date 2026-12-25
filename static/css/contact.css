@@ -263,10 +263,6 @@
     font-weight: 600;
   }
 
-.contact-article-h2 {
-    font-size: var(--sm-screen-mid-fs);
-  }
-
 .contact-article-p {
     font-size: var(--normal-screen-fs);
   }
