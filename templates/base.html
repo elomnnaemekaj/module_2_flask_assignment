@@ -1,81 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet"
-              href="{{ url_for('static', filename='css/style.css') }}">
-        {% block dedicated_css %}{% endblock %}
-        <link rel="shortcut icon" href="{{ url_for('static', filename='images/branding/favicon.svg')}}" type="image/x-icon">
-        <title>{% block title %} JUNE TECH {% endblock %}</title>
-    </head>
-    <body>
-        {% block header %}
-            <header>
-                <nav class="nav">
-                    <a href="{{ url_for('home') }}" class="header-logo">
-                        <div class="logo">
-                            <img src="{{ url_for('static', filename='images/branding/logo-june-tech-school.svg') }}" alt="logo">
-                        </div>
-                    </a>
-                    <ul class="nav-ul">
-                        {% for nav_url, nav_link in nav_links.items() %}
-                            {% if nav_url=="login" %}
-                                <a href="{{ url_for(nav_url) }}" class="nav-link nav-link-btn">
-                                    <li class="nav-item">{{ nav_link }}</li>
-                                </a>
-                            {% else %}
-                                <a href="{{ url_for(nav_url) }}" class="nav-link">
-                                    <li class="nav-item">{{ nav_link }}</li>
-                                </a>
-                            {% endif %}
-                        {% endfor %}
-                    </ul>
-                </nav>
-            </header>
-        {% endblock %}
-        <main>
-            {% block content %}{% endblock %}
-        </main>
-        <footer>
-            <a href="{{ url_for('home') }}" class="footer-logo">
-                <h1 class="logo">LOGO</h1>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+    {% block dedicated_css %}{% endblock %}
+    <link
+      rel="shortcut icon"
+      href="{{ url_for('static', filename='images/branding/favicon.svg') }}"
+      type="image/x-icon"
+    />
+    <title>{% block title %}JUNE TECH{% endblock %}</title>
+  </head>
+  <body>
+    {% block header %}
+      <header>
+        <nav class="nav">
+          <a href="{{ url_for('home') }}" class="header-logo">
+            <div class="logo">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 360 100"
+                role="img"
+                aria-label="June Tech School logo"
+              >
+                <g
+                  fill="none"
+                  stroke="#0B2B59"
+                  stroke-width="6"
+                  stroke-linejoin="round"
+                >
+                  <path d="M18 60 Q48 26 78 60 L78 83 Q48 53 18 83Z" />
+                  <path d="M18 60 Q48 26 78 60" />
+                  <path d="M48 12 L78 27 L48 42 L18 27Z" />
+                  <path d="M77 27 V49" />
+                </g>
+                <text
+                  x="98"
+                  y="46"
+                  font-family="Arial,sans-serif"
+                  font-size="25"
+                  font-weight="700"
+                  fill="#0B2B59"
+                >
+                  JUNE TECH
+                </text>
+                <text
+                  x="98"
+                  y="73"
+                  font-family="Arial,sans-serif"
+                  font-size="22"
+                  font-weight="700"
+                  fill="#1764D8"
+                >
+                  SCHOOL
+                </text>
+              </svg>
+            </div>
+          </a>
+          <ul class="nav-ul">
+            {% for nav_url, nav_link in nav_links.items() %}
+              {% if nav_url=="login" %}
+                <a href="{{ url_for(nav_url) }}" class="nav-link nav-link-btn">
+                  <li class="nav-item">{{ nav_link }}</li>
+                </a>
+              {% else %}
+                <a href="{{ url_for(nav_url) }}" class="nav-link">
+                  <li class="nav-item">{{ nav_link }}</li>
+                </a>
+              {% endif %}
+            {% endfor %}
+          </ul>
+        </nav>
+      </header>
+    {% endblock %}
+    <main>{% block content %}{% endblock %}</main>
+    <footer>
+      <a href="{{ url_for('home') }}" class="footer-logo">
+        <div class="logo">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 360 100"
+            role="img"
+            aria-label="June Tech School logo"
+          >
+            <g
+              fill="none"
+              stroke="#0B2B59"
+              stroke-width="6"
+              stroke-linejoin="round"
+            >
+              <path d="M18 60 Q48 26 78 60 L78 83 Q48 53 18 83Z" />
+              <path d="M18 60 Q48 26 78 60" />
+              <path d="M48 12 L78 27 L48 42 L18 27Z" />
+              <path d="M77 27 V49" />
+            </g>
+            <text
+              x="98"
+              y="46"
+              font-family="Arial,sans-serif"
+              font-size="25"
+              font-weight="700"
+              fill="#0B2B59"
+            >
+              JUNE TECH
+            </text>
+            <text
+              x="98"
+              y="73"
+              font-family="Arial,sans-serif"
+              font-size="22"
+              font-weight="700"
+              fill="#1764D8"
+            >
+              SCHOOL
+            </text>
+          </svg>
+        </div>
+      </a>
+      <section class="footer-section">
+        <ul class="courses-ul">
+          <h3>Courses</h3>
+          {% for course in courses %}
+            <a href="{{ url_for('courses') }}" class="footer-link">
+              <li class="footer-item">{{ course }}</li>
             </a>
-            <section class="footer-section">
-                <ul class="courses-ul">
-                    <h3>Courses</h3>
-                    {% for course in courses %}
-                        <a href="{{ url_for('courses') }}" class="footer-link">
-                            <li class="footer-item">{{ course }}</li>
-                        </a>
-                    {% endfor %}
-                </ul>
-                <ul class="quick-links-ul">
-                    <h3>Quick Links</h3>
-                    {% for footer_quick_link_url, footer_quick_link in footer_quick_links.items() %}
-                        <a href="{{ url_for(footer_quick_link_url) }}" class="footer-link">
-                            <li class="footer-item">{{ footer_quick_link }}</li>
-                        </a>
-                    {% endfor %}
-                </ul>
-                <aside>
-                    <h3>Head Office:</h3>
-                    <address>
-                        <strong>Liffey &amp; Oak Studio</strong>
-                        <br>
-                        42 Fitzwilliam Lane
-                        <br>
-                        Dublin 2, D02 X999
-                        <br>
-                        Ireland
-                        <br>
-                        <a href="tel:+35315550199">+353 1 555 0199</a>
-                    </address>
-                </aside>
-            </section>
-        </footer>
-        <article class="footer-article">
-            <p>© JUNE TECH 2026. All Right Reserved.</p>
-        </article>
-    </body>
-</html>
+          {% endfor %}
+        </ul>
+        <ul class="quick-links-ul">
+          <h3>Quick Links</h3>
+          {% for footer_quick_link_url, footer_quick_link in footer_quick_links.items() %}
+            <a href="{{ url_for(footer_quick_link_url) }}" class="footer-link">
+              <li class="footer-item">{{ footer_quick_link }}</li>
+            </a>
+          {% endfor %}
+        </ul>
+        <aside>
+          <h3>Head Office:</h3>
+          <address>
+            <strong>Liffey &amp; Oak Studio</strong>
+            <br />
+            42 Fitzwilliam Lane
+            <br />
+            Dublin 2, D02 X999
+            <br />
+            Ireland
+            <br />
+            <a href="tel:+35315550199">+353 1 555 0199</a>
+          </address>
+        </aside>
+      </section>
+    </footer>
+    <article class="footer-article">
+      <p>© JUNE TECH 2026. All Right Reserved.</p>
+    </article>
+  </body>
