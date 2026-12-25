@@ -53,8 +53,8 @@
 }
 
 .card-container {
-  min-width: min-content;
-  min-height: min-content;
+  width: 350px;
+  height: 400px;
   display: flex;
   flex-direction: column;
   border-radius: 25px;
@@ -107,6 +107,9 @@
 
 
 @media screen and (max-width: 900px) {
+  .courses-section{
+    padding: unset;
+  }
   .courses-banner {
     height: 20vh;
     padding-left: 10%;
@@ -126,11 +129,30 @@
   }
 
 .card-container {
-    height: 450px;
-  }
+  min-width: min-content;
+  min-height: min-content;
+  display: flex;
+  flex-direction: column;
+  border-radius: 25px;
+  border: 2px solid black;
+}
+
+.card-article h2{
+  max-width: 24ch;
+}
+
+.card-article > p {
+  font-weight: 500;
+  max-width: 34ch;
+}
 
 .card-article {
     height: 200px;
+  }
+
+  .card-list{
+    justify-content: center;
+    padding: 10%;
   }
 }
 
