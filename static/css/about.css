@@ -91,6 +91,14 @@
   line-height: 1.5;
 }
 
+.about-aside {
+    width: 45%;
+  }
+
+.about-hero-img{
+  width: 100%;
+}
+
 
 @media screen and (max-width: 1400px) {
   .about-top-section > h1 {
