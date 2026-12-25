@@ -53,8 +53,8 @@
 }
 
 .card-container {
-  width: 350px;
-  height: 400px;
+  min-width: min-content;
+  min-height: min-content;
   display: flex;
   flex-direction: column;
   border-radius: 25px;
@@ -97,6 +97,7 @@
   font-weight: 700;
   align-self: center;
   margin-top: 30px;
+  margin-bottom: 20px;
 }
 
 .card-btn:hover {
@@ -133,8 +134,13 @@
   }
 }
 
+@media screen and (max-width: 768px){
+  .card-article h2{
+    font-size: 20px;
+  }
+}
 
-@media screen and (max-width: 300px) {
+@media screen and (max-width: 384px) {
   .courses-banner {
     height: 10vh;
   }
@@ -150,4 +156,10 @@
 .courses-banner-article > p {
     font-size: 12px;
   }
+  .card-article h2{
+    font-size: 16px;
+  }
+  .card-article > p {
+  font-size: 14;
+}
 }
