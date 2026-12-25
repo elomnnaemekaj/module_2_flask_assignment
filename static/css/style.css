@@ -156,38 +156,66 @@ footer section > aside > h3 {
     justify-content: center;
   }
 
+  .nav-link-btn{
+    padding: 5px;
+    font-size: 14px;
+  }
+
+  .nav-item{
+    font-size: 14px;
+  }
+
 footer {
     flex-direction: column;
     gap: 20px;
+  }
+
+  .header-logo{
+    margin-top: 10px;
+    align-self: center;
+  }
+
+  .logo{
+    width: 150px;
+  }
+
+  footer > section > ul > h3,
+  footer section > aside > h3 {
+    font-size: 14px;
+  }
+
+  .footer-item, 
+  address{
+    font-size: 12px;
   }
 }
 
 
 @media screen and (max-width: 360px) {
+  .nav-item{
+    font-size: 12px;
+  }
+
+  .nav-link-btn{
+    padding: 3px;
+    font-size: 12px;
+  }
+
   footer {
     padding: 20px 20px;
   }
 
 footer > section > ul > h3,
   footer section > aside > h3 {
-    font-size: 16px;
-  }
-  .header-logo, .footer-logo{
-    margin-top: 10px;
-    align-self: center;
+    font-size: 12px;
   }
 
   .logo{
     width: 100px;
-    align-self: center;
   }
   
 .footer-item {
     font-weight: 600;
-  }
-
-  footer h3{
-    font-size: 12px;
   }
 
   .footer-item, 
